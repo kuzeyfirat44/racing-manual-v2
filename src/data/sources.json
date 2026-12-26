@@ -1,0 +1,719 @@
+{
+ "refs": [
+  [
+   "IMSA",
+   [
+    [
+     "International Motor Sports Association",
+     "https://en.wikipedia.org/wiki/International_Motor_Sports_Association"
+    ],
+    [
+     "Hurley Haywood",
+     "https://en.wikipedia.org/wiki/Hurley_Haywood"
+    ],
+    [
+     "Scott Pruett",
+     "https://en.wikipedia.org/wiki/Scott_Pruett"
+    ],
+    [
+     "Al Holbert",
+     "https://en.wikipedia.org/wiki/Al_Holbert"
+    ],
+    [
+     "Porsche 962",
+     "https://en.wikipedia.org/wiki/Porsche_962"
+    ],
+    [
+     "Jaguar XJR-9",
+     "https://en.wikipedia.org/wiki/Jaguar_XJR-9"
+    ],
+    [
+     "Cadillac DPi-V.R",
+     "https://en.wikipedia.org/wiki/Cadillac_DPi-V.R"
+    ],
+    [
+     "Stuttcars: Porsche at the 24 Hours of Daytona",
+     "https://www.stuttcars.com/porsche-at-the-24-hours-of-daytona/"
+    ]
+   ]
+  ],
+  [
+   "Formula 1",
+   [
+    [
+     "Formula One",
+     "https://en.wikipedia.org/wiki/Formula_One"
+    ],
+    [
+     "Lewis Hamilton",
+     "https://en.wikipedia.org/wiki/Lewis_Hamilton"
+    ],
+    [
+     "Michael Schumacher",
+     "https://en.wikipedia.org/wiki/Michael_Schumacher"
+    ],
+    [
+     "Ayrton Senna",
+     "https://en.wikipedia.org/wiki/Ayrton_Senna"
+    ],
+    [
+     "Fernando Alonso",
+     "https://en.wikipedia.org/wiki/Fernando_Alonso"
+    ]
+   ]
+  ],
+  [
+   "IndyCar",
+   [
+    [
+     "IndyCar Series",
+     "https://en.wikipedia.org/wiki/IndyCar_Series"
+    ],
+    [
+     "Indianapolis 500",
+     "https://en.wikipedia.org/wiki/Indianapolis_500"
+    ],
+    [
+     "A. J. Foyt",
+     "https://en.wikipedia.org/wiki/A._J._Foyt"
+    ],
+    [
+     "Mario Andretti",
+     "https://en.wikipedia.org/wiki/Mario_Andretti"
+    ],
+    [
+     "Scott Dixon",
+     "https://en.wikipedia.org/wiki/Scott_Dixon"
+    ],
+    [
+     "Alex Palou",
+     "https://en.wikipedia.org/wiki/%C3%81lex_Palou"
+    ]
+   ]
+  ],
+  [
+   "WEC & Le Mans",
+   [
+    [
+     "FIA World Endurance Championship",
+     "https://en.wikipedia.org/wiki/FIA_World_Endurance_Championship"
+    ],
+    [
+     "Tom Kristensen",
+     "https://en.wikipedia.org/wiki/Tom_Kristensen"
+    ],
+    [
+     "Jacky Ickx",
+     "https://en.wikipedia.org/wiki/Jacky_Ickx"
+    ],
+    [
+     "Sebastien Buemi",
+     "https://en.wikipedia.org/wiki/S%C3%A9bastien_Buemi"
+    ],
+    [
+     "Porsche 917",
+     "https://en.wikipedia.org/wiki/Porsche_917"
+    ],
+    [
+     "Audi R10 TDI",
+     "https://en.wikipedia.org/wiki/Audi_R10_TDI"
+    ],
+    [
+     "Porsche 919 Hybrid",
+     "https://en.wikipedia.org/wiki/Porsche_919_Hybrid"
+    ]
+   ]
+  ],
+  [
+   "GT3 & GT1",
+   [
+    [
+     "Group GT3",
+     "https://en.wikipedia.org/wiki/Group_GT3"
+    ],
+    [
+     "Laurens Vanthoor",
+     "https://en.wikipedia.org/wiki/Laurens_Vanthoor"
+    ],
+    [
+     "Augusto Farfus",
+     "https://en.wikipedia.org/wiki/Augusto_Farfus"
+    ],
+    [
+     "Christopher Mies",
+     "https://en.wikipedia.org/wiki/Christopher_Mies"
+    ],
+    [
+     "BMW Z4 (E89)",
+     "https://en.wikipedia.org/wiki/BMW_Z4_(E89)"
+    ],
+    [
+     "McLaren F1 GTR",
+     "https://en.wikipedia.org/wiki/McLaren_F1_GTR"
+    ],
+    [
+     "Mercedes-Benz CLK GTR",
+     "https://en.wikipedia.org/wiki/Mercedes-Benz_CLK_GTR"
+    ],
+    [
+     "Porsche 911 GT1",
+     "https://en.wikipedia.org/wiki/Porsche_911_GT1"
+    ],
+    [
+     "1995 24 Hours of Le Mans",
+     "https://en.wikipedia.org/wiki/1995_24_Hours_of_Le_Mans"
+    ],
+    [
+     "1998 FIA GT Championship",
+     "https://en.wikipedia.org/wiki/1998_FIA_GT_Championship"
+    ]
+   ]
+  ],
+  [
+   "NASCAR",
+   [
+    [
+     "NASCAR Cup Series",
+     "https://en.wikipedia.org/wiki/NASCAR_Cup_Series"
+    ],
+    [
+     "Richard Petty",
+     "https://en.wikipedia.org/wiki/Richard_Petty"
+    ],
+    [
+     "Dale Earnhardt",
+     "https://en.wikipedia.org/wiki/Dale_Earnhardt"
+    ],
+    [
+     "Jimmie Johnson",
+     "https://en.wikipedia.org/wiki/Jimmie_Johnson"
+    ],
+    [
+     "Bill Elliott",
+     "https://en.wikipedia.org/wiki/Bill_Elliott"
+    ],
+    [
+     "Plymouth Superbird",
+     "https://en.wikipedia.org/wiki/Plymouth_Superbird"
+    ],
+    [
+     "Next Gen (NASCAR)",
+     "https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)"
+    ]
+   ]
+  ],
+  [
+   "Super GT",
+   [
+    [
+     "Super GT",
+     "https://en.wikipedia.org/wiki/Super_GT"
+    ],
+    [
+     "Ronnie Quintarelli",
+     "https://en.wikipedia.org/wiki/Ronnie_Quintarelli"
+    ],
+    [
+     "Sho Tsuboi",
+     "https://en.wikipedia.org/wiki/Sho_Tsuboi"
+    ],
+    [
+     "Satoshi Motoyama",
+     "https://en.wikipedia.org/wiki/Satoshi_Motoyama"
+    ],
+    [
+     "Nissan GT-R in motorsport",
+     "https://en.wikipedia.org/wiki/Nissan_GT-R_in_motorsport"
+    ],
+    [
+     "Dailysportscar: 2024 GT500 title",
+     "https://www.dailysportscar.com/2024/12/07/tsuboi-yamashita-toms-clinch-super-gt-gt500-titles-in-suzuka-qualifying.html"
+    ],
+    [
+     "Race24: 2025 GT500 final",
+     "https://www.race24.asia/en-us/articles/41532"
+    ]
+   ]
+  ],
+  [
+   "DTM",
+   [
+    [
+     "Deutsche Tourenwagen Masters",
+     "https://en.wikipedia.org/wiki/Deutsche_Tourenwagen_Masters"
+    ],
+    [
+     "Bernd Schneider (racing driver)",
+     "https://en.wikipedia.org/wiki/Bernd_Schneider_(racing_driver)"
+    ],
+    [
+     "Klaus Ludwig",
+     "https://en.wikipedia.org/wiki/Klaus_Ludwig"
+    ],
+    [
+     "Rene Rast",
+     "https://en.wikipedia.org/wiki/Ren%C3%A9_Rast"
+    ],
+    [
+     "Alfa Romeo 155",
+     "https://en.wikipedia.org/wiki/Alfa_Romeo_155"
+    ],
+    [
+     "Sports Car Digest: 1992 DTM season",
+     "https://sportscardigest.com/1992-dtm-season-mercedes-benz/"
+    ]
+   ]
+  ],
+  [
+   "2026 Season",
+   [
+    [
+     "2026 IndyCar Series",
+     "https://en.wikipedia.org/wiki/2026_IndyCar_Series"
+    ],
+    [
+     "2026 Indianapolis 500",
+     "https://en.wikipedia.org/wiki/2026_Indianapolis_500"
+    ],
+    [
+     "2026 24 Hours of Le Mans",
+     "https://en.wikipedia.org/wiki/2026_24_Hours_of_Le_Mans"
+    ],
+    [
+     "Formula1.com: Hamilton's first Ferrari win",
+     "https://www.formula1.com/en/latest/article/hamilton-claims-stellar-maiden-grand-prix-victory-for-ferrari-in-barcelona-as-antonelli-suffers-shock-retirement.4yCXiPLHUdcnl2BwNpqUIa"
+    ],
+    [
+     "Bleacher Report: 2026 NASCAR Chase format",
+     "https://bleacherreport.com/articles/25496017-nascar-playoff-2026-rules-format-schedule-prize-money-and-predictions"
+    ]
+   ]
+  ],
+  [
+   "Circuits",
+   [
+    [
+     "Suzuka International Racing Course",
+     "https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course"
+    ],
+    [
+     "Nurburgring",
+     "https://en.wikipedia.org/wiki/N%C3%BCrburgring"
+    ],
+    [
+     "Sebring International Raceway",
+     "https://en.wikipedia.org/wiki/Sebring_International_Raceway"
+    ],
+    [
+     "Mount Panorama Circuit",
+     "https://en.wikipedia.org/wiki/Mount_Panorama_Circuit"
+    ],
+    [
+     "Indianapolis Motor Speedway",
+     "https://en.wikipedia.org/wiki/Indianapolis_Motor_Speedway"
+    ],
+    [
+     "Circuit de la Sarthe",
+     "https://en.wikipedia.org/wiki/Circuit_de_la_Sarthe"
+    ],
+    [
+     "Circuit de Monaco",
+     "https://en.wikipedia.org/wiki/Circuit_de_Monaco"
+    ],
+    [
+     "Circuit de Spa-Francorchamps",
+     "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"
+    ],
+    [
+     "Daytona International Speedway",
+     "https://en.wikipedia.org/wiki/Daytona_International_Speedway"
+    ]
+   ]
+  ],
+  [
+   "Race Weekend",
+   [
+    [
+     "FIA 2026 F1 Sporting Regulations",
+     "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_05_-_2026-02-27.pdf"
+    ],
+    [
+     "IndyCar: Qualifying procedures",
+     "https://www.indycar.com/Fan-Info/INDYCAR-101/On-Track-Competition/Qualfiying-Procedures"
+    ],
+    [
+     "Motorsport.com: WEC Hyperpole format",
+     "https://www.motorsport.com/wec/news/wec-to-adopt-hyperpole-qualifying-format-at-all-rounds-from-2024/10534645/"
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   "Lewis Hamilton",
+   "Picture by Lauren Hurley / No 10 Downing Street",
+   "OGL 3",
+   "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg"
+  ],
+  [
+   "Michael Schumacher",
+   "Aecio Neves - Wellington Pedro/Imprensa MG / Derivative work: F1fans, FMSky",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:Michael_Schumacher%2C_September_2005.jpg"
+  ],
+  [
+   "Ayrton Senna",
+   "File:Ayrton Senna 2.jpg: Instituto Ayrton Senna derivative work: F1fans",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_Pesawat_RC_Cropped.jpg"
+  ],
+  [
+   "Fernando Alonso",
+   "United Autosports",
+   "CC BY-SA 2.0",
+   "https://commons.wikimedia.org/wiki/File:Alonso-68_%2824710447098%29.jpg"
+  ],
+  [
+   "Laurens Vanthoor",
+   "Wolkenjaeger",
+   "CC BY 4.0",
+   "https://commons.wikimedia.org/wiki/File:Laurens_Vanthoor_%28portrait%2C_2024%29.jpg"
+  ],
+  [
+   "Augusto Farfus",
+   "Flickr photographer",
+   "CC BY-SA 2.0",
+   "https://commons.wikimedia.org/wiki/File:Augusto_Farfus%2C_Brands_Hatch_2018_%2845568475721%29.jpg"
+  ],
+  [
+   "Christopher Mies",
+   "DriverDatabase1",
+   "CC0",
+   "https://commons.wikimedia.org/wiki/File:Christopher_mies.jpg"
+  ],
+  [
+   "Mercedes W11",
+   "Artes Max from Spain",
+   "CC BY-SA 2.0",
+   "https://commons.wikimedia.org/wiki/File:2020_Formula_One_tests_Barcelona%2C_Mercedes-AMG_F1_W11_EQ_Performance%2C_Hamilton.jpg"
+  ],
+  [
+   "Ferrari F2004",
+   "Rick Dikeman",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Michael_Schumacher_Ferrari_2004.jpg"
+  ],
+  [
+   "McLaren MP4/4",
+   "Flickr photographer",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_McLaren_MP4_4_Goodwood_Festival_of_Speed_2013_%2822904979802%29.jpg"
+  ],
+  [
+   "Audi R8 LMS",
+   "Charles from Port Chester, New York",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:Audi_R8_LMS_GT3_Evo_II_%282022%29_%2852565766187%29.jpg"
+  ],
+  [
+   "Al Holbert (Lowenbrau Porsche 962)",
+   "The359 at English Wikipedia",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Lowenbrau962.JPG"
+  ],
+  [
+   "Suzuka track map (recoloured)",
+   "Will Pittenger",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Suzuka_circuit_map--2005.svg"
+  ],
+  [
+   "Nordschleife track map (recoloured)",
+   "Pitlane02",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Circuit_N%C3%BCrburgring-2013-Nordschleife.svg"
+  ],
+  [
+   "Sebring track map (recoloured)",
+   "Will Pittenger",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Sebring_International_Raceway.svg"
+  ],
+  [
+   "Mount Panorama track map (recoloured)",
+   "Will Pittenger",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Mount_Panorama_street_racing_circuit_in_Australia.svg"
+  ],
+  [
+   "A.J. Foyt",
+   "Sarah Stierch",
+   "CC BY 4.0",
+   "https://commons.wikimedia.org/wiki/File:AJ_Foyt_at_Foyt_Wine_Vault_-_2015_-_Sarah_Stierch_2.jpg"
+  ],
+  [
+   "Alfa Romeo 155 V6 TI",
+   "MrWalkr",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:1993_Alfa_Romeo_155_V6_TI_DTM_ARM.jpg"
+  ],
+  [
+   "Audi R10 TDI",
+   "Joachim Kohler",
+   "CC BY 3.0",
+   "https://commons.wikimedia.org/wiki/File:Neckarsulm-AudiForum-Audi-R10-TDI.jpg"
+  ],
+  [
+   "Audi RS 5 DTM",
+   "Morio",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Nico_Muller_2019_DTM_Hockenheim_%28May%29_FP1_2.jpg"
+  ],
+  [
+   "Bernd Schneider",
+   "Lutz H",
+   "CC BY 2.0 de",
+   "https://commons.wikimedia.org/wiki/File:BerndSchneider.JPG"
+  ],
+  [
+   "Bill Elliott's Thunderbird",
+   "Chris Short from Detroit, MI, United States",
+   "CC BY-SA 2.0",
+   "https://commons.wikimedia.org/wiki/File:Bill_Elliott_1987_Ford_Thunderbird_%2811700486193%29.jpg"
+  ],
+  [
+   "BMW Z4 GT3",
+   "ACBE25",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:BMW_Z4_GT3_Marc_VDS_Racing.jpg"
+  ],
+  [
+   "Cadillac DPi-V.R",
+   "Osajus",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:Mustang_Cadillac_DPi-_V.R_%28cropped2%29.jpg"
+  ],
+  [
+   "Dale Earnhardt",
+   "Camera Operator: TSGT JACK BRADEN, USAF",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Dale_Earnhardt_visits_Langley_AFB.jpg"
+  ],
+  [
+   "Daytona track map (recoloured)",
+   "Stl66dmk",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Daytona_International_Speedway_Road_Course_2024.svg"
+  ],
+  [
+   "Honda NSX-GT",
+   "Takayuki Suzuki",
+   "CC BY-SA 2.0",
+   "https://commons.wikimedia.org/wiki/File:Green%21_Green%21%21_%28No.100_RAYBRIG_NSX-GT%29.jpg"
+  ],
+  [
+   "Hurley Haywood",
+   "Martin Lee from London, UK",
+   "CC BY-SA 2.0",
+   "https://commons.wikimedia.org/wiki/File:Hurley_Haywood_on_the_podium_at_the_1994_Le_Mans_%28cropped%29.jpg"
+  ],
+  [
+   "Indianapolis track map (recoloured)",
+   "Spyder_Monkey",
+   "CC BY 3.0",
+   "https://commons.wikimedia.org/wiki/File:Indianapolis_Oval.svg"
+  ],
+  [
+   "IndyCar banner",
+   "Flickr photographer",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:2019_IndyCar_Series%2C_Indianapolis_Motor_Speedway_%2847966333303%29.jpg"
+  ],
+  [
+   "Jacky Ickx",
+   "Alexander Migl",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Jacky_Ickx_Portr%C3%A4t_Mille_Miglia_2018.jpg"
+  ],
+  [
+   "Jaguar XJR-9",
+   "Morio",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Jaguar_XJR-9_LM_front-left_Heritage_Motor_Centre%2C_Gaydon.jpg"
+  ],
+  [
+   "Jimmie Johnson",
+   "TaurusEmerald",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Jimmie_Johnson_Sonoma_2026.jpg"
+  ],
+  [
+   "Klaus Ludwig",
+   "Crosa from Nuernberg",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:Klaus_Ludwig_%283664589379%29_%28cropped%29.jpg"
+  ],
+  [
+   "Le Mans track map (recoloured)",
+   "Will Pittenger",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Circuit_de_la_Sarthe_track_map.svg"
+  ],
+  [
+   "Mario Andretti",
+   "United Autosports",
+   "CC BY-SA 2.0",
+   "https://commons.wikimedia.org/wiki/File:Mario_Andretti_Goodwood_Festival_of_Speed_2021_%28cropped%29.jpg"
+  ],
+  [
+   "McLaren F1 GTR",
+   "PSParrot from England",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:1998_Goodwood_Festival_of_Speed_%2815781190981%29.jpg"
+  ],
+  [
+   "Mercedes 190E Evo II",
+   "Valder137",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_190E_1992_2.5-16_AMG_Evolution_II_DTM_Klaus_Ludwig_LSide_MBMuse_9June2013_%2814796951839%29.jpg"
+  ],
+  [
+   "Mercedes CLK GTR",
+   "Stephen Hynds",
+   "CC BY-SA 2.0",
+   "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLK_GTR_at_Goodwood_2014_001.jpg"
+  ],
+  [
+   "Monaco track map (recoloured)",
+   "Will Pittenger",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Formula_1_track_map.svg"
+  ],
+  [
+   "NASCAR Next Gen",
+   "Nascar9919",
+   "CC BY 4.0",
+   "https://commons.wikimedia.org/wiki/File:Denny_Hamlin%2C_2026_Las_Vegas_Spring%2C_Cup.jpg"
+  ],
+  [
+   "Nissan GT-R GT500",
+   "Tokumeigakarinoaoshima",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:No.23_MOTUL_AUTECH_GT-R_at_2014_SUPER_GT_SUZUKA_TEST_%2819%29.jpg"
+  ],
+  [
+   "Plymouth Superbird",
+   "BUTTON74",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Superbird_Yellow.jpg"
+  ],
+  [
+   "Porsche 911 GT1",
+   "Morio",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1-96_front-left_Porsche_Museum.jpg"
+  ],
+  [
+   "Porsche 911 GT3 R",
+   "Florian Volk from Deutschland",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:-911_Porsche_911_GT3_R_-_Manthey_Racing_%2840100143965%29.jpg"
+  ],
+  [
+   "Porsche 917K",
+   "MrWalkr",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:1969_Porsche_917K_Red.jpg"
+  ],
+  [
+   "Porsche 919 Hybrid",
+   "Matti Blume",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Porsche%2C_IAA_2017%2C_Frankfurt_%281Y7A2248%29.jpg"
+  ],
+  [
+   "Porsche 962",
+   "Brian Snelson from Hockley, Essex, England",
+   "CC BY 2.0",
+   "https://commons.wikimedia.org/wiki/File:2006FOS_1988Porsche962CLeMans.jpg"
+  ],
+  [
+   "Renault R25",
+   "Willtron",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Renault_R25_%282005%29_Fernando_Alonso.jpg"
+  ],
+  [
+   "Rene Rast",
+   "Steffen Prossdorf",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:2023-04-21_Motorsport%2C_ABB_FIA_Formula_E_World_Championship%2C_Berlin_E-Prix_2023_1DX_0598_by_Stepro.jpg"
+  ],
+  [
+   "Richard Petty",
+   "TaurusEmerald",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Richard_Petty_Las_Vegas_Fall_2024.jpg"
+  ],
+  [
+   "Ronnie Quintarelli",
+   "Thfeeder",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Quintarelli_Sepang_25.jpg"
+  ],
+  [
+   "Satoshi Motoyama",
+   "Morio",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Satoshi_Motoyama_2010_Motorsport_Japan.jpg"
+  ],
+  [
+   "Scott Dixon",
+   "Spongetastic69",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Scott_Dixon_at_Road_America_in_2021.png"
+  ],
+  [
+   "Scott Pruett",
+   "Nascar fan mx",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Scott_Pruett.jpg"
+  ],
+  [
+   "Sho Tsuboi",
+   "Morio",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Sho_Tsuboi_2024_SF_Suzuka_%28Nov%29.jpg"
+  ],
+  [
+   "Spa-Francorchamps track map (recoloured)",
+   "Will Pittenger",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:Spa-Francorchamps_of_Belgium.svg"
+  ],
+  [
+   "Sebastien Buemi",
+   "Martin Lee from London, UK",
+   "CC BY-SA 2.0",
+   "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa%2C_Brendon_Hartley_%26_Sebastien_Buemi_take_the_podium_for_2nd_in_Hypercar_at_the_2023_Le_Mans_%2853468554280%29_%28cropped%29.jpg"
+  ],
+  [
+   "Tom Kristensen",
+   "Audi Communications Motorsport / Ferdi Kraling Motorsport-Bild GmbH",
+   "CC BY 3.0",
+   "https://commons.wikimedia.org/wiki/File:Tom_Kristensen_2014-06-10_001.jpg"
+  ],
+  [
+   "Toyota GR Supra GT500",
+   "Aos.1905",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Au_TOM%27S_GR_Supra_2025_%28front_three-quarter_view%29_at_Osaka_Auto_Messe_2026.jpg"
+  ],
+  [
+   "Alex Palou",
+   "City of Detroit",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Alex_Palou_at_2024_Chevrolet_Detroit_Grand_Prix.jpg"
+  ]
+ ]
+}
