@@ -1,6 +1,6 @@
 // The real car shown from above for each championship. The pictures are in
 // img/top: NAME-small.webp has the nose at the top, NAME.webp has it on the right.
-// Each picture is 510 by 230 cm, so all nine cars are to the same scale.
+// Each picture is 510 by 230 cm, so all nine cars are at roughly the same scale.
 export default {
   imsa: ['Porsche RS Spyder', 'Built for the American Le Mans Series, which IMSA ran. It won its class title three years in a row, from 2006 to 2008.'],
   f1: ['Red Bull show car', 'Shown at the 2013 Geneva Motor Show in the colours of the year Sebastian Vettel won his fourth title in a row.'],

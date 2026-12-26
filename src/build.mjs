@@ -117,7 +117,7 @@ page({
   <div class="hero-in">
     <div>
       <h1>Nine kinds of racing, explained from the start</h1>
-      <p>These are nine real race cars, seen from above and shown at the same scale. Pick one to learn who races it, where, and why people love it.</p>
+      <p>These are nine real race cars, photographed from above and shown at roughly the same scale. Pick one to learn who races it, where, and why people love it.</p>
     </div>
     <div class="start" id="start">
       <div class="gantry" aria-hidden="true">${'<i></i>'.repeat(5)}</div>
@@ -294,7 +294,7 @@ page({
   main: `
 <section class="page-head"><div class="wrap"><h1>Sources and credits</h1><p class="lead">Facts were checked against these pages in October 2026, when most seasons were still running. If something looks out of date, a record has probably been broken since.</p></div></section>
 <section class="wrap refs">${sources.refs.map(([h, l]) => `<div><h2>${esc(h)}</h2><ul>${l.map(([n, u]) => `<li><a href="${esc(u)}">${esc(n)}</a></li>`).join('')}</ul></div>`).join('')}</section>
-<section class="soft"><div class="wrap"><h2>Photos and maps</h2><p>All ${sources.credits.length} come from Wikimedia Commons. The track maps were recoloured for this site and are shared under the same licences as the originals. The nine cars seen from above were cut out of their photos and straightened so you look right down on them. Where one side was hidden in the photo, it was filled in from the other side. Those pictures are shared under the same licences as the originals too.</p>
+<section class="soft"><div class="wrap"><h2>Photos and maps</h2><p>All ${sources.credits.length} come from Wikimedia Commons. The track maps were recoloured for this site and are shared under the same licences as the originals. The nine cars seen from above were cut out of their photos, turned to face the same way and, where needed, corrected for the camera angle. Small areas hidden by people or reflections on the BMW and the Red Bull were filled in from the other side of the car. Those pictures are shared under the same licences as the originals too.</p>
 <div class="scroll"><table class="plain"><thead><tr><th scope="col">Picture</th><th scope="col">By</th><th scope="col">Licence and original</th></tr></thead><tbody>${sources.credits.map(([n, a, l, u]) => `<tr><th scope="row">${esc(n)}</th><td>${esc(a)}</td><td><a href="${esc(u)}">${esc(l)}</a></td></tr>`).join('')}</tbody></table></div>
 <p>The typeface is Archivo by Omnibus-Type, used under the SIL Open Font License.</p></div></section>`,
 });
