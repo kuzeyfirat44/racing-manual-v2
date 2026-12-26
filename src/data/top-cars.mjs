@@ -9,6 +9,6 @@ export default {
   gt3: ['BMW M6 GT3', 'Based on the M6 road car, and photographed at Monza during a stop.'],
   gt1: ['McLaren F1 GTR', 'The 1997 version, with the longer tail. The names on the doors are JJ Lehto and Steve Soper.'],
   nascar: ['Chevrolet Camaro ZL1', "Bubba Wallace's number 43 from 2018. This top view was made with AI from a real photo, so the smallest lettering is not exact."],
-  'super-gt': ['Nissan GT-R GT500', 'The Xanavi Nismo car that won the 2008 title.'],
-  dtm: ['Mercedes C-Class', 'Gary Paffett drove this car to the 2005 title.'],
+  'super-gt': ['Nissan GT-R GT500', 'The Xanavi Nismo car that won the 2008 title. This top view was made with AI from a real photo, so the smallest lettering is not exact.'],
+  dtm: ['Mercedes C-Class', 'Gary Paffett drove this car to the 2005 title. This top view was made with AI from a real photo, so the smallest lettering is not exact.'],
 };
