@@ -12,7 +12,7 @@ The pages are built from a few files, so you never edit the HTML by hand:
 | --- | --- |
 | Championships, drivers, cars | `src/data/series.mjs` |
 | Terms, flags, circuits, quiz, car manual | `src/data/guides.mjs` |
-| The cars drawn from above | `src/cars.mjs` |
+| The real cars seen from above | `src/data/top-cars.mjs` and `img/top` |
 | Colours and layout | `style.css` |
 | Quiz, search and other interactions | `app.js` |
 

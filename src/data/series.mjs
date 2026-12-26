@@ -4,7 +4,7 @@
 export default [
 {
   id: 'imsa', file: 'imsa', name: 'IMSA', full: 'IMSA WeatherTech SportsCar Championship',
-  kind: 'gtp', livery: { base: '#F47B20', stripe: '#12284B', num: 59 }, ink: '#14171a',
+  livery: { base: '#F6B40E', stripe: '#D3201F' }, ink: '#14171a',
   short: 'North American endurance racing, day and night, with fast and slower cars sharing the track.',
   watch: 'Rolex 24 at Daytona, January', like: 'long races and lots going on at once',
   lead: 'Races here are measured in hours. Purpose-built prototypes and road-based GT cars start together, and the quick ones have to find a way through the slower ones all day and all night.',
@@ -35,7 +35,7 @@ export default [
 },
 {
   id: 'f1', file: 'f1', name: 'Formula 1', full: 'FIA Formula One World Championship',
-  kind: 'f1', livery: { base: '#D4141A', stripe: '#ffffff', num: 44 }, ink: '#ffffff',
+  livery: { base: '#1E2560', stripe: '#E3122F' }, ink: '#ffffff',
   short: 'Single-seaters built by the teams themselves. The most advanced cars in racing.',
   watch: 'Monaco for the drama, Spa for the driving', like: 'technology, strategy and big names',
   lead: 'Every team designs its own car from the ground up, so F1 is an engineering contest and a driving contest at the same time. Two drivers per team, about two dozen countries, one world champion.',
@@ -68,7 +68,7 @@ export default [
 },
 {
   id: 'indycar', file: 'indycar', name: 'IndyCar', full: 'NTT IndyCar Series',
-  kind: 'indy', livery: { base: '#1B49C4', stripe: '#ffffff', num: 10 }, ink: '#ffffff',
+  livery: { base: '#C4121F', stripe: '#ffffff' }, ink: '#ffffff',
   short: 'American single-seaters on ovals, city streets and road courses, home of the Indy 500.',
   watch: 'Indianapolis 500, May', like: 'speed and close finishes',
   lead: 'Every team starts with the same Dallara chassis and picks a Chevrolet or Honda engine, so the driver and the strategy make the difference. No other top series asks its drivers to master ovals, street circuits and road courses in one season.',
@@ -107,7 +107,7 @@ export default [
 },
 {
   id: 'wec', file: 'wec', name: 'WEC and Le Mans', full: 'FIA World Endurance Championship',
-  kind: 'hypercar', livery: { base: '#8CC7E8', stripe: '#F0641E', num: 8 }, ink: '#14171a',
+  livery: { base: '#C3C8CD', stripe: '#B3121C' }, ink: '#14171a',
   short: 'The world championship for long-distance racing, built around the 24 Hours of Le Mans.',
   watch: '24 Hours of Le Mans, June', like: 'big manufacturers and a real test of endurance',
   lead: 'Ferrari, Porsche, Toyota, Cadillac, BMW and Peugeot race each other for six, eight, ten or 24 hours. Three drivers share each car. Being fast matters, and so does still being there at the end.',
@@ -137,7 +137,7 @@ export default [
 },
 {
   id: 'gt3', file: 'gt3', name: 'GT3', full: 'FIA GT3, raced in championships worldwide',
-  kind: 'gt', livery: { base: '#0E7A47', stripe: '#F4E04D', num: 54 }, ink: '#ffffff',
+  livery: { base: '#1F62AE', stripe: '#ffffff' }, ink: '#ffffff',
   short: 'Racing versions of supercars you can buy, balanced so that any of them can win.',
   watch: 'Spa 24 Hours, early summer', like: 'cars you recognise and packed grids',
   lead: 'GT3 is a type of car, not one championship. Porsche, Ferrari, BMW, Mercedes, Audi and others build them, teams buy them, and they race all over the world. Professionals and well-funded amateurs often share the same car.',
@@ -164,7 +164,7 @@ export default [
 },
 {
   id: 'gt1', file: 'gt1', name: 'GT1 era', full: 'BPR Global GT Series and FIA GT Championship, 1994 to 1999',
-  kind: 'gt1', livery: { base: '#C9CED3', stripe: '#1B1D22', num: 1 }, ink: '#14171a',
+  livery: { base: '#EEF0F2', stripe: '#D3201F' }, ink: '#14171a',
   short: 'Six wild years in the 1990s when supercars became race cars, and then the reverse.',
   watch: 'Look up the 1995 24 Hours of Le Mans', like: 'the best-looking race cars ever built',
   lead: 'It began with supercars turned into race cars. It ended with pure race cars that had a few road versions built to satisfy the rules. In between came some of the most loved machines of all time.',
@@ -187,7 +187,7 @@ export default [
 },
 {
   id: 'nascar', file: 'nascar', name: 'NASCAR', full: 'NASCAR Cup Series',
-  kind: 'stock', livery: { base: '#FFC60B', stripe: '#1B1D22', num: 43 }, ink: '#14171a',
+  livery: { base: '#74C4DA', stripe: '#7A1733' }, ink: '#14171a',
   short: 'Forty heavy V8 cars running inches apart, mostly on banked ovals.',
   watch: 'Daytona 500, February', like: 'contact, noise and packs of cars',
   lead: 'America\'s most-watched racing. The cars are big, heavy and tough, and they are meant to touch. On the fastest ovals they run nose to tail at around 200 mph, and nobody can win without help from someone else.',
@@ -219,7 +219,7 @@ export default [
 },
 {
   id: 'super-gt', file: 'super-gt', name: 'Super GT', full: 'Super GT, formerly the All Japan Grand Touring Car Championship',
-  kind: 'gt500', livery: { base: '#D92F73', stripe: '#ffffff', num: 36 }, ink: '#ffffff',
+  livery: { base: '#26262B', stripe: '#D3121C' }, ink: '#ffffff',
   short: 'Japan\'s biggest series: Toyota against Nissan against Honda, with weight added to winners.',
   watch: 'The Fuji round in May', like: 'Japanese cars and constant overtaking',
   lead: 'Two classes race at once. GT500 cars from Toyota, Nissan and Honda are some of the fastest GT cars anywhere, and they spend the whole race threading through a big field of GT300s. Score points and your car gets heavier.',
@@ -249,7 +249,7 @@ export default [
 },
 {
   id: 'dtm', file: 'dtm', name: 'DTM', full: 'Deutsche Tourenwagen Masters',
-  kind: 'dtm', livery: { base: '#55389C', stripe: '#F5B700', num: 33 }, ink: '#ffffff',
+  livery: { base: '#F2602C', stripe: '#26323C' }, ink: '#14171a',
   short: 'Germany\'s home series. Touring cars for decades, GT3 supercars since 2021.',
   watch: 'Norisring, summer', like: 'short, hard races',
   lead: 'DTM started with cars that looked like the ones in the car park and turned into a factory war between Mercedes, BMW, Audi, Opel and Alfa Romeo. Since 2021 it has raced GT3 cars, with one professional driver in each.',

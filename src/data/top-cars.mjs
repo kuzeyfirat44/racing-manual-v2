@@ -1,0 +1,14 @@
+// The real car shown from above for each championship. The pictures are in
+// img/top: NAME-small.webp has the nose at the top, NAME.webp has it on the right.
+// Each picture is 510 by 230 cm, so all nine cars are to the same scale.
+export default {
+  imsa: ['Porsche RS Spyder', 'Built for the American Le Mans Series, which IMSA ran. It won its class title three years in a row, from 2006 to 2008.'],
+  f1: ['Red Bull show car', 'Shown at the 2013 Geneva Motor Show in the colours of the year Sebastian Vettel won his fourth title in a row.'],
+  indycar: ['Dallara IR3', 'Dan Wheldon drove this car in 2004 and won his first IndyCar race with it, at Motegi in Japan.'],
+  wec: ['Audi R10 TDI', 'The first diesel car to win Le Mans. It did it three times, from 2006 to 2008.'],
+  gt3: ['BMW M6 GT3', 'Based on the M6 road car, and photographed at Monza during a stop.'],
+  gt1: ['McLaren F1 GTR', 'The 1997 version, with the longer tail. The names on the doors are JJ Lehto and Steve Soper.'],
+  nascar: ['Chevrolet Camaro ZL1', "Bubba Wallace's number 43 at Dover in 2018."],
+  'super-gt': ['Nissan GT-R GT500', 'The Xanavi Nismo car that won the 2008 title.'],
+  dtm: ['Mercedes C-Class', 'Gary Paffett drove this car to the 2005 title.'],
+};

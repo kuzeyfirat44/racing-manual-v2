@@ -1,8 +1,8 @@
 // Builds every page of the site. Run it with:  node src/build.mjs
 import { writeFileSync, readFileSync, statSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { car, carSide } from './cars.mjs';
 import series, { compare } from './data/series.mjs';
+import topCars from './data/top-cars.mjs';
 import { terms, flags, circuits, weekend, quiz, carManual } from './data/guides.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -32,6 +32,9 @@ const webpSize = (f) => {
   return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
 };
 const img = (f, alt, cls = '') => { const [w, h] = webpSize(f); return `<img ${cls ? `class="${cls}" ` : ''}src="${f}" alt="${esc(alt)}" width="${w}" height="${h}" loading="lazy" decoding="async">`; };
+// the real car for a championship, seen from above
+const topCar = (id, cls = 'car', alt = '') => `<img class="${cls}" src="img/top/${id}-small.webp" alt="${alt}" width="345" height="765" decoding="async">`;
+const sideCar = (id, lazy) => `<img class="car-side" src="img/top/${id}.webp" alt="${lazy ? '' : esc(topCars[id][0]) + ' seen from above'}" width="1530" height="690"${lazy ? ' loading="lazy"' : ''} decoding="async">`;
 const facts = (rows, cls = 'facts') => `<dl class="${cls}">${rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${text(v)}</dd></div>`).join('')}</dl>`;
 
 const guides = [
@@ -105,7 +108,7 @@ ${main}
 }
 
 // ---------- home ----------
-const slot = (s) => `<li class="slot" style="${paint(s)}"><a href="${s.file}.html"><span class="box">${car(s.kind, s.livery)}</span><span class="slot-name">${s.name}</span></a></li>`;
+const slot = (s) => `<li class="slot" style="${paint(s)}"><a href="${s.file}.html"><span class="box">${topCar(s.id)}</span><span class="slot-name">${s.name}</span></a></li>`;
 page({
   file: 'index', cls: 'home', title: 'Home',
   desc: 'A plain-English guide to nine kinds of motor racing: Formula 1, IndyCar, NASCAR, IMSA, WEC and Le Mans, GT3, GT1, Super GT and DTM.',
@@ -114,7 +117,7 @@ page({
   <div class="hero-in">
     <div>
       <h1>Nine kinds of racing, explained from the start</h1>
-      <p>These are the cars, drawn to the same scale. Pick one to learn who races it, where, and why people love it.</p>
+      <p>These are nine real race cars, seen from above and shown at the same scale. Pick one to learn who races it, where, and why people love it.</p>
     </div>
     <div class="start" id="start">
       <div class="gantry" aria-hidden="true">${'<i></i>'.repeat(5)}</div>
@@ -169,7 +172,8 @@ series.forEach((s, i) => {
     main: `
 <section class="livery">
   <div class="wrap"><h1>${s.name}</h1><p class="full">${esc(s.full)}</p><p class="lead">${text(s.lead)}</p></div>
-  <div class="road"><div class="side">${carSide(s.kind, s.livery)}</div></div>
+  <div class="road"><div class="side">${sideCar(s.id)}</div></div>
+  <p class="wrap on-road"><strong>${esc(topCars[s.id][0])}</strong> ${esc(topCars[s.id][1])}</p>
 </section>
 <section class="wrap two">
   <div><h2>At a glance</h2>${facts(s.glance, 'facts wide')}</div>
@@ -181,7 +185,7 @@ ${s.finishes ? `<section class="soft"><div class="wrap"><h2>${s.finishesTitle}</
 ${s.drivers ? `<section class="soft"><div class="wrap"><h2>${s.driversTitle}</h2><div class="drivers">${s.drivers.map(driverBlock).join('')}</div></div></section>` : ''}
 <section class="wrap"><h2>How it got here</h2><ol class="history">${s.history.map(([y, t, d]) => `<li><span class="year">${y}</span><div><h3>${esc(t)}</h3><p>${text(d)}</p></div></li>`).join('')}</ol></section>
 ${s.quote ? `<blockquote class="wrap"><p>"${esc(s.quote[0])}"</p><footer>${esc(s.quote[1])}</footer></blockquote>` : ''}
-<a class="next" href="${next.file}.html" style="${paint(next)}"><span class="wrap"><span><small>Next championship</small><strong>${next.name}</strong></span>${carSide(next.kind, next.livery)}</span></a>`,
+<a class="next" href="${next.file}.html" style="${paint(next)}"><span class="wrap"><span><small>Next championship</small><strong>${next.name}</strong></span>${sideCar(next.id, true)}</span></a>`,
   });
 });
 
@@ -281,7 +285,7 @@ page({
 <section class="page-head"><div class="wrap"><h1>Qualifying</h1><p class="lead">Ten questions, and every answer is somewhere on this site. Get them all right and you start from pole.</p></div></section>
 <section class="wrap quiz" id="quiz"><noscript>The quiz needs JavaScript to run.</noscript></section>
 <script type="application/json" id="quiz-data">${JSON.stringify(quiz.map((q) => [...q, names[q[4]]]))}</script>
-<template id="quiz-car">${car('f1', by.f1.livery)}</template><template id="quiz-rival">${car('f1', { base: '#8b9299', stripe: '#6b7278', num: '' })}</template>`,
+<template id="quiz-car">${topCar('f1')}</template><template id="quiz-rival">${topCar('f1', 'car rival')}</template>`,
 });
 
 // ---------- sources ----------
@@ -290,7 +294,7 @@ page({
   main: `
 <section class="page-head"><div class="wrap"><h1>Sources and credits</h1><p class="lead">Facts were checked against these pages in October 2026, when most seasons were still running. If something looks out of date, a record has probably been broken since.</p></div></section>
 <section class="wrap refs">${sources.refs.map(([h, l]) => `<div><h2>${esc(h)}</h2><ul>${l.map(([n, u]) => `<li><a href="${esc(u)}">${esc(n)}</a></li>`).join('')}</ul></div>`).join('')}</section>
-<section class="soft"><div class="wrap"><h2>Photos and maps</h2><p>All ${sources.credits.length} come from Wikimedia Commons. The track maps were recoloured for this site and are shared under the same licences as the originals. The cars drawn from above were made for this site.</p>
+<section class="soft"><div class="wrap"><h2>Photos and maps</h2><p>All ${sources.credits.length} come from Wikimedia Commons. The track maps were recoloured for this site and are shared under the same licences as the originals. The nine cars seen from above were cut out of their photos and straightened so you look right down on them. Where one side was hidden in the photo, it was filled in from the other side. Those pictures are shared under the same licences as the originals too.</p>
 <div class="scroll"><table class="plain"><thead><tr><th scope="col">Picture</th><th scope="col">By</th><th scope="col">Licence and original</th></tr></thead><tbody>${sources.credits.map(([n, a, l, u]) => `<tr><th scope="row">${esc(n)}</th><td>${esc(a)}</td><td><a href="${esc(u)}">${esc(l)}</a></td></tr>`).join('')}</tbody></table></div>
 <p>The typeface is Archivo by Omnibus-Type, used under the SIL Open Font License.</p></div></section>`,
 });
