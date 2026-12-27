@@ -17,7 +17,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{var t=localStorage.getItem('light');if(t)document.documentElement.dataset.light=t}catch(e){}</script>
-<link rel="stylesheet" href="style.css?3417aec6">
+<link rel="stylesheet" href="style.css?461563d4">
 </head>
 <body class="series" style="--base:#C4121F;--stripe:#ffffff;--on:#ffffff">
 <a class="skip" href="#main">Skip to content</a>
@@ -25,10 +25,13 @@
   <a class="brand" href="index.html">The Racing Manual</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav id="menu" aria-label="Main">
-    <details class="drop"><summary>Championships</summary>
+    <details class="drop" name="nav"><summary>Championships</summary>
       <ul><li><a href="imsa.html" style="--base:#F6B40E;--stripe:#D3201F;--on:#14171a"><i></i>IMSA</a></li><li><a href="f1.html" style="--base:#1E2560;--stripe:#E3122F;--on:#ffffff"><i></i>Formula 1</a></li><li><a href="indycar.html" aria-current="page" style="--base:#C4121F;--stripe:#ffffff;--on:#ffffff"><i></i>IndyCar</a></li><li><a href="wec.html" style="--base:#C3C8CD;--stripe:#B3121C;--on:#14171a"><i></i>WEC and Le Mans</a></li><li><a href="gt3.html" style="--base:#1F62AE;--stripe:#ffffff;--on:#ffffff"><i></i>GT3</a></li><li><a href="gt1.html" style="--base:#EEF0F2;--stripe:#D3201F;--on:#14171a"><i></i>GT1 era</a></li><li><a href="nascar.html" style="--base:#74C4DA;--stripe:#7A1733;--on:#14171a"><i></i>NASCAR</a></li><li><a href="super-gt.html" style="--base:#26262B;--stripe:#D3121C;--on:#ffffff"><i></i>Super GT</a></li><li><a href="dtm.html" style="--base:#F2602C;--stripe:#26323C;--on:#14171a"><i></i>DTM</a></li></ul>
     </details>
-    <a href="car-manual.html">The car manual</a><a href="circuits.html">Circuits</a><a href="race-weekend.html">Race weekend</a><a href="compare.html">Compare cars</a><a href="terms.html">Racing terms</a><a href="quiz.html">Quiz</a>
+    <details class="drop" name="nav"><summary>Guides</summary>
+      <ul><li><a href="car-manual.html">The car manual</a></li><li><a href="circuits.html">Circuits</a></li><li><a href="race-weekend.html">Race weekend</a></li><li><a href="compare.html">Compare cars</a></li><li><a href="terms.html">Racing terms</a></li><li><a href="quiz.html">Quiz</a></li></ul>
+    </details>
+    <a href="find-your-series.html">Find your series</a><a href="calendar.html">Race calendar</a><a href="watch-along.html">Watch along</a>
   </nav>
   <div class="tools">
     <button type="button" id="search-open">Search</button>
@@ -45,7 +48,7 @@
 <section class="wrap two">
   <div><h2>At a glance</h2><dl class="facts wide"><div><dt>Where</dt><dd>North America</dd></div><div><dt>Oldest race</dt><dd>Indianapolis 500, since 1911</dd></div><div><dt>Race length</dt><dd>About two hours, or 500 miles at Indy</dd></div><div><dt>Top speed</dt><dd>More than 370 km/h on ovals</dd></div><div><dt>Cars at the Indy 500</dt><dd>33</dd></div><div><dt>Crowd at the Indy 500</dt><dd>More than 300,000</dd></div></dl></div>
   <div><h2>How to spot it on TV</h2><ul class="cues"><li>Open wheels like F1, but with a clear screen wrapped around the cockpit. That is the <a class="term" href="terms.html#aeroscreen" data-tip="A titanium frame and tough clear screen around the cockpit, introduced in 2020 to protect the driver's head from debris.">Aeroscreen</a>.</li><li>Some races run on an oval, turning only left.</li><li>A <a class="term" href="terms.html#rolling-start" data-tip="The cars are already moving, behind a pace car or safety car, when the race begins. The Indy 500 starts this way with eleven rows of three.">rolling start</a> behind a pace car.</li></ul>
-  <p class="first"><strong>Watch first</strong> Indianapolis 500, May</p></div>
+  <p class="first"><strong>Watch first</strong> Indianapolis 500, May<br><a href="calendar.html?s=indycar">See the 2027 races</a></p></div>
 </section>
 <section class="soft"><div class="wrap"><h2>Five Indy 500s worth looking up</h2><ol class="finishes"><li><span class="gap">0.0233 s</span><div><h3>2026: Felix Rosenqvist beats David Malukas</h3><p>The closest finish in the race's history, after a record 70 lead changes. It is Rosenqvist's first 500 win.</p></div></li><li><span class="gap">0.043 s</span><div><h3>1992: Al Unser Jr. beats Scott Goodyear</h3><p>On a bitterly cold day of crashes, Goodyear comes from last to within a car length. &quot;You just don't know what Indy means,&quot; says Unser.</p></div></li><li><span class="gap">0.0635 s</span><div><h3>2006: Sam Hornish Jr. beats Marco Andretti</h3><p>Andretti is 19 and moments from winning on his first try. Hornish uses his <a class="term" href="terms.html#drafting" data-tip="Driving close behind another car, where the air is already moving, so you need less power. Also called slipstreaming.">slipstream</a> to pass him on the final straight.</p></div></li><li><span class="gap">Last corner</span><div><h3>2011: Dan Wheldon wins the 100th anniversary race</h3><p>Rookie J.R. Hildebrand leads into the final corner and hits the wall. Wheldon drives past to win his second 500.</p></div></li><li><span class="gap">74.6 mph</span><div><h3>1911: Ray Harroun wins the first one</h3><p>Everyone else carries a mechanic to look out for traffic. Harroun fits a mirror and drives alone, for nearly seven hours.</p></div></li></ol></div></section>
 <section class="wrap"><h2>The car</h2>
@@ -84,6 +87,6 @@
   <ul id="hits"></ul><p id="hits-note" role="status"></p>
 </dialog>
 <div id="tip" role="tooltip" hidden></div>
-<script src="app.js?4ca9c0c3" defer></script>
+<script src="app.js?0d16182d" defer></script>
 </body>
 </html>

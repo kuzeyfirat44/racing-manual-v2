@@ -3,6 +3,9 @@ import { writeFileSync, readFileSync, statSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import series, { compare } from './data/series.mjs';
 import topCars from './data/top-cars.mjs';
+import calendar, { checked } from './data/calendar.mjs';
+import match from './data/match.mjs';
+import watch, { kinds } from './data/watch.mjs';
 import { terms, flags, circuits, weekend, quiz, carManual } from './data/guides.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -45,6 +48,27 @@ const guides = [
   ['terms', 'Racing terms', `${terms.length} words you will hear, in plain English.`],
   ['quiz', 'Quiz', 'Ten questions. Your score sets your grid position.'],
 ];
+const tools = [
+  ['find-your-series', 'Find your series', 'Six quick questions to find the championship that suits you.'],
+  ['calendar', 'Race calendar', 'The 2027 races, shown in your own time.'],
+  ['watch-along', 'Watch along', 'Keep it open during a race and tap what you see.'],
+];
+
+// ---------- 2027 races, in the order they start ----------
+// what the clock says in a time zone, turned into UTC
+const toUtc = (day, time, zone) => {
+  const want = Date.parse(`${day}T${time}:00Z`);
+  const seen = (ms) => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: zone, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(ms).map((x) => [x.type, x.value])); return Date.parse(`${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:00Z`); };
+  let ms = want; for (let i = 0; i < 2; i++) ms += want - seen(ms);
+  return new Date(ms).toISOString().slice(0, 16) + 'Z';
+};
+const races = Object.entries(calendar).flatMap(([s, list]) => list.map(([d, e, n, p, time, zone, why, hours]) => {
+  if (!by[s] || Number.isNaN(Date.parse(d)) || (e && e < d) || !time !== !zone) throw new Error('Check this race: ' + n);
+  return { s, d, e: e || d, n, p, u: time ? toUtc(d, time, zone) : '', local: time, why, h: hours || 2.5 };
+})).sort((a, b) => a.d.localeCompare(b.d) || (a.u || '~').localeCompare(b.u || '~'));
+const day = (d, o) => new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', ...o }).format(Date.parse(d));
+const dates = (r) => r.e === r.d ? day(r.d, { weekday: 'short', day: 'numeric', month: 'short' }) : `${day(r.d, r.d.slice(0, 7) === r.e.slice(0, 7) ? { day: 'numeric' } : { day: 'numeric', month: 'short' })} to ${day(r.e, { day: 'numeric', month: 'short' })}`;
+write('races.json', JSON.stringify(races.map(({ s, d, e, n, p, u, h, why }) => ({ s, d, e, n, p, u, h, big: why ? 1 : 0 }))));
 const hash = (f) => createHash('sha1').update(readFileSync(new URL(f, root))).digest('hex').slice(0, 8);
 
 function page({ file, title, desc, main, style = '', cls = '' }) {
@@ -77,10 +101,13 @@ function page({ file, title, desc, main, style = '', cls = '' }) {
   <a class="brand" href="index.html"${on('index')}>The Racing Manual</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav id="menu" aria-label="Main">
-    <details class="drop"><summary>Championships</summary>
+    <details class="drop" name="nav"><summary>Championships</summary>
       <ul>${series.map((s) => `<li><a href="${s.file}.html"${on(s.file)} style="${paint(s)}"><i></i>${s.name}</a></li>`).join('')}</ul>
     </details>
-    ${guides.map(([f, n]) => `<a href="${f}.html"${on(f)}>${n}</a>`).join('')}
+    <details class="drop" name="nav"><summary>Guides</summary>
+      <ul>${guides.map(([f, n]) => `<li><a href="${f}.html"${on(f)}>${n}</a></li>`).join('')}</ul>
+    </details>
+    ${tools.map(([f, n]) => `<a href="${f}.html"${on(f)}>${n}</a>`).join('')}
   </nav>
   <div class="tools">
     <button type="button" id="search-open">Search</button>
@@ -130,6 +157,10 @@ page({
 
 <section class="wrap pick">
   <h2>Which one should you watch first?</h2>
+  <div class="helpers">
+    <p>Answer six quick questions and get a championship that suits you. <a class="btn" href="find-your-series.html">Find your series</a></p>
+    <p id="next-big">See when all the big races of 2027 start, in your own time. <a class="btn" href="calendar.html">Open the calendar</a></p>
+  </div>
   <table class="picks">
     <thead><tr><th scope="col">If you like</th><th scope="col">Try</th><th scope="col">Start with</th></tr></thead>
     <tbody>${series.map((s) => `<tr><td>${esc(s.like[0].toUpperCase() + s.like.slice(1))}</td><th scope="row"><a href="${s.file}.html" style="${paint(s)}"><i></i>${s.name}</a></th><td>${esc(s.watch)}</td></tr>`).join('')}</tbody>
@@ -178,7 +209,7 @@ series.forEach((s, i) => {
 <section class="wrap two">
   <div><h2>At a glance</h2>${facts(s.glance, 'facts wide')}</div>
   <div><h2>How to spot it on TV</h2><ul class="cues">${s.spot.map((x) => `<li>${text(x)}</li>`).join('')}</ul>
-  <p class="first"><strong>Watch first</strong> ${esc(s.watch)}</p></div>
+  <p class="first"><strong>Watch first</strong> ${esc(s.watch)}${calendar[s.id] ? `<br><a href="calendar.html?s=${s.id}">See the 2027 races</a>` : ''}</p></div>
 </section>
 ${s.finishes ? `<section class="soft"><div class="wrap"><h2>${s.finishesTitle}</h2><ol class="finishes">${s.finishes.map(([y, gap, t, d]) => `<li><span class="gap">${gap}</span><div><h3>${y}: ${esc(t)}</h3><p>${text(d)}</p></div></li>`).join('')}</ol></div></section>` : ''}
 <section class="wrap"><h2>${s.carsTitle}</h2>${s.cars.map((c) => carBlock(c, s)).join('')}</section>
@@ -254,6 +285,54 @@ page({
 <div><h2>Penalties, mildest first</h2><dl class="pens">${weekend.penalties.map(([k, v]) => `<div><dt>${k}</dt><dd>${text(v)}</dd></div>`).join('')}</dl></div></section>`,
 });
 
+// ---------- find your series ----------
+page({
+  file: 'find-your-series', title: 'Find your series', desc: 'Six quick questions to find the kind of racing that suits you, and the first race to watch.',
+  main: `
+<section class="page-head"><div class="wrap"><h1>Find your series</h1><p class="lead">Six quick questions. You don't need to know anything about racing to answer them.</p></div></section>
+<section class="wrap quiz" id="match"><noscript><p>This needs JavaScript. The <a href="index.html">home page</a> has a table that helps you choose instead.</p></noscript></section>
+<script type="application/json" id="match-data">${JSON.stringify({ q: match, s: Object.fromEntries(series.map((s) => [s.id, { f: s.file, n: s.name, t: s.short, w: s.watch, p: paint(s) }])) })}</script>`,
+});
+
+// ---------- calendar ----------
+const months = [...new Set(races.map((r) => r.d.slice(0, 7)))];
+page({
+  file: 'calendar', title: 'Race calendar', desc: `${races.length} race dates for 2027 from Formula 1, IndyCar, NASCAR, IMSA, WEC, GT3, Super GT and DTM, shown in your own time.`,
+  main: `
+<section class="page-head"><div class="wrap cal-head"><div><h1>Race calendar 2027</h1><p class="lead">Eight championships in one list. Start times change to match the clock on your device.</p></div>
+<div class="next-race" id="next-race" hidden></div></div></section>
+<section class="wrap" id="cal">
+<div class="cal-tools" id="cal-tools" hidden>
+  <div class="seg" role="group" aria-label="Championship" id="cal-series"><button type="button" data-v="" aria-pressed="true">All</button>${series.filter((s) => calendar[s.id]).map((s) => `<button type="button" data-v="${s.id}" aria-pressed="false">${s.name}</button>`).join('')}</div>
+  <label class="tick"><input type="checkbox" id="cal-big" checked> Only the big races</label>
+  <p id="cal-note" role="status"></p>
+  <button type="button" class="btn" id="cal-save">Save these to my calendar</button>
+</div>
+${months.map((m) => `<section class="month"><h2>${day(m + '-01', { month: 'long' })}</h2><ul class="races">${races.filter((r) => r.d.startsWith(m)).map((r) => `<li data-s="${r.s}" data-d="${r.d}" data-e="${r.e}" data-u="${r.u}" data-h="${r.h}"${r.why ? ' data-big' : ''}><p class="when"><b>${dates(r)}</b> <span>${r.local ? r.local + ' at the track' : 'Time to be announced'}</span></p><div><h3>${esc(r.n)}</h3><p>${esc(r.p)}</p>${r.why ? `<p class="why-big">${esc(r.why)}</p>` : ''}</div><a href="${by[r.s].file}.html" style="${paint(by[r.s])}"><i></i>${by[r.s].name}</a></li>`).join('')}</ul></section>`).join('')}
+<p class="note">Checked on ${checked}. Dates and times can change, so look at the championship's own website before you make plans. Most start times are announced closer to the race. IndyCar times are when the TV broadcast begins. Two dates mean a race weekend or a race that runs overnight. The Super GT calendar is provisional, and the October GT World Challenge race in Hungary is missing because its exact date isn't confirmed here yet. The GT1 era ended in the 1990s, so it has no races.</p>
+</section>`,
+});
+
+// ---------- watch along ----------
+const flagIds = { yellow: 'yellow', red: 'red', blue: 'blue', white: 'white', black: 'black', meatball: 'black-with-an-orange-disc', chequered: 'chequered' };
+page({
+  file: 'watch-along', title: 'Watch along', cls: 'along', desc: 'Keep this page open during a race. Tap what you see, from a yellow flag to a pit stop, and find out what is going on.',
+  main: `
+<section class="page-head"><div class="wrap"><h1>Watch along</h1><p class="lead">Keep this open during a race. Tap what you see, and find out what is going on.</p></div></section>
+<section class="wrap along-in">
+  <div class="along-pick">
+    <h2>What are you watching?</h2>
+    <div class="seg" role="group" aria-label="Kind of race" id="kind">${kinds.map(([id, n], i) => `<button type="button" data-v="${id}" aria-pressed="${i === 0}">${n}</button>`).join('')}</div>
+    <label class="tick" id="awake-box" hidden><input type="checkbox" id="awake"> Keep my screen on</label>
+    <h2>What do you see?</h2>
+    ${watch.map(([group, items]) => `<h3>${group}</h3><div class="sees">${items.map(([id, n, flag]) => `<button type="button" data-id="${id}" aria-pressed="false">${flag ? `<span class="flag-edge" aria-hidden="true"><span class="flag ${flag}"></span></span>` : ''}${n}</button>`).join('')}</div>`).join('')}
+  </div>
+  <div class="answer" id="answer" role="status"><p class="empty">Tap something you see in the race, and the answer appears here.</p></div>
+</section>
+<noscript><section class="wrap">${watch.map(([, items]) => items.map(([, n, , a, b]) => `<h3>${n}</h3><p>${esc(a)} ${esc(b)}</p>`).join('')).join('')}</section></noscript>
+<script type="application/json" id="watch-data">${JSON.stringify({ kinds: Object.fromEntries(kinds), see: Object.fromEntries(watch.flatMap(([, items]) => items.map(([id, n, flag, a, b, x]) => [id, { n, a, b, x, more: flag ? 'race-weekend.html#flag-' + flagIds[id] : '' }]))) })}</script>`,
+});
+
 // ---------- compare ----------
 page({
   file: 'compare', title: 'Compare cars', desc: 'Put any two race cars next to each other, or sort all 25 by power, weight or year.',
@@ -307,7 +386,8 @@ page({
 // ---------- search index, sitemap ----------
 const idx = [
   ...series.map((s) => [s.name, 'Championship', `${s.file}.html`, `${s.full}. ${s.short}`]),
-  ...guides.map(([f, n, d]) => [n, 'Guide', `${f}.html`, d]),
+  ...[...tools, ...guides].map(([f, n, d]) => [n, 'Guide', `${f}.html`, d]),
+  ...races.filter((r) => r.why).map((r) => [`${r.n} 2027`, `Race, ${by[r.s].name}`, `calendar.html?s=${r.s}`, `${dates(r)}, ${r.p}. ${r.why}`]),
   ...series.flatMap((s) => (s.drivers || []).map((d) => [d[1], `Driver, ${s.name}`, `${s.file}.html#driver-${d[0]}`, bare(d[4])])),
   ...series.flatMap((s) => s.cars.map((c) => [`${c[1]} ${c[2]}`, `Car, ${s.name}`, `${s.file}.html#car-${c[0]}`, bare(c[3])])),
   ...carManual.cars.map((c) => [c[1], 'Car manual', `car-manual.html#car-${c[0]}`, bare(c[3])]),
@@ -317,6 +397,6 @@ const idx = [
   ...flags.map((f) => [`${f[0]} flag`, 'Flag', `race-weekend.html#flag-${slug(f[0])}`, f[2]]),
 ];
 write('search.json', JSON.stringify(idx));
-const all = ['index', ...series.map((s) => s.file), ...guides.map((g) => g[0]), 'sources'];
+const all = ['index', ...series.map((s) => s.file), ...tools.map((g) => g[0]), ...guides.map((g) => g[0]), 'sources'];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${all.map((f) => `<url><loc>${SITE}${f === 'index' ? '' : f + '.html'}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`Built ${all.length + 1} pages and ${idx.length} search entries.`);

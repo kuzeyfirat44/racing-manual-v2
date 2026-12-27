@@ -179,6 +179,7 @@ a > i {
 .cues li { padding-left: 2.4rem; position: relative; margin-bottom: 1rem; max-width: 52ch; }
 .cues li::before { content: ''; position: absolute; left: 0; top: .42em; width: 1.5rem; height: .8rem; background: linear-gradient(90deg, var(--base) 58%, var(--stripe) 58% 84%, var(--base) 84%); outline: 1px solid rgb(0 0 0 / .18); }
 .first { margin-top: 1.6rem; padding: 1rem 1.2rem; background: var(--base); color: var(--on); }
+.first a { color: inherit; }
 .first strong { display: block; font-stretch: 115%; }
 
 .machine { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; padding-block: 2rem; }
@@ -341,6 +342,53 @@ blockquote footer { margin-top: .8rem; color: var(--ink-2); }
 .refs h2 { font-size: 1.15rem; margin-bottom: .5rem; }
 .soft .wrap > p + .scroll { margin-block: 1.4rem; }
 
+/* ---------- find your series, calendar, watch along ---------- */
+.helpers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.5rem 3rem; margin-bottom: 2.6rem; }
+.helpers .btn { display: table; margin-top: .8rem; }
+.helpers .btn, #cal-save, #match > .btn { background: var(--ink); color: var(--paper); }
+.laps .done { background: var(--ink-2); }
+.matched { display: grid; grid-template-columns: 1fr 1.1fr; background: var(--base); color: var(--on); margin-bottom: 2.6rem; scroll-margin-top: 6rem; }
+.matched > div:first-child { padding: clamp(1.4rem, 4vw, 3rem); }
+.matched h2 { font-size: clamp(2.3rem, 6vw, 4.4rem); margin-block: .3rem 1rem; }
+.matched h2:focus, .quiz h2:focus { outline: none; }
+.matched a { color: inherit; font-weight: 700; display: inline-block; margin-top: 1rem; }
+.matched-road { background: var(--asphalt); display: grid; place-items: center; padding: 1.5rem; border-left: 14px solid var(--stripe); }
+#match .two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2rem 3rem; }
+#match h3 { margin-bottom: .7rem; }
+.reasons li { padding: .5rem 0; border-top: 1px solid var(--line); }
+.also li + li { margin-top: .9rem; } .also a { color: var(--ink); font-weight: 700; }
+.cal-head { display: flex; flex-wrap: wrap; gap: 2rem 4rem; justify-content: space-between; align-items: end; }
+.next-race { min-width: min(100%, 19rem); padding-left: 1.4rem; border-left: 6px solid #fff; }
+.next-race strong { display: block; font-stretch: 125%; font-weight: 800; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.15; margin-block: .2rem .5rem; font-variant-numeric: tabular-nums; }
+.cal-tools { margin-bottom: 2.6rem; }
+.cal-tools .btn { margin-top: 1rem; }
+.tick { display: flex; width: fit-content; align-items: center; gap: .6rem; margin-block: 1.1rem .5rem; padding-block: .3rem; cursor: pointer; }
+.tick input { width: 1.3rem; height: 1.3rem; accent-color: var(--ink); }
+.month { padding: 0; } .month + .month { margin-top: 2.6rem; }
+.month h2 { margin-bottom: .8rem; }
+.races li { display: grid; grid-template-columns: 11rem 1fr 11rem; gap: .3rem 2rem; padding: .95rem 0; border-top: 1px solid var(--line); align-items: baseline; }
+.when b { display: block; font-stretch: 112%; } .when span, .races h3 + p { color: var(--ink-2); }
+.why-big { margin-top: .3rem; }
+.races li > a { color: var(--ink); }
+#cal > .note { margin-top: 2.6rem; }
+.along-in { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2.5rem clamp(2rem, 5vw, 4rem); align-items: start; }
+.along-pick h2 { font-size: 1.5rem; margin-bottom: 1rem; } .along-pick h2:not(:first-child) { margin-top: 2.2rem; }
+.along-pick h3 { margin: 1.6rem 0 .7rem; font-size: 1.05rem; }
+.along .page-head .wrap { padding-block: clamp(1.6rem, 4vw, 2.6rem); }
+.along .along-in { padding-top: clamp(1.8rem, 4vw, 3rem); }
+.sees { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.2rem), 1fr)); gap: .6rem; }
+.sees button { display: flex; align-items: center; gap: .7rem; min-height: 4rem; padding: .6rem .8rem; text-align: left; line-height: 1.25; font-weight: 600; border: 2px solid var(--line); border-radius: 6px; background: var(--soft); touch-action: manipulation; }
+.sees button:hover { border-color: var(--ink); }
+.sees button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.sees .flag { display: block; width: 2.5rem; height: 1.8rem; background-size: .7rem .65rem; }
+.sees .flag.white { background-size: auto; } .sees .flag.meatball { background: radial-gradient(circle at 50% 50%, #ff7a00 0 .5rem, #14171a .54rem); }
+.flag-edge { flex: none; filter: drop-shadow(0 0 1px #7d858e) drop-shadow(0 0 1px #7d858e); }
+.answer { position: sticky; top: 5.5rem; padding: clamp(1.3rem, 3vw, 2.2rem); background: var(--asphalt); color: #fff; }
+.answer h2 { margin-bottom: .9rem; padding-right: 4.5rem; } .answer p + p { margin-top: .9rem; } .answer a { color: #fff; }
+.answer .here { padding: .8rem 1rem; background: #fff; color: #1a1e23; }
+.shut { position: absolute; top: 1rem; right: 1rem; padding: .35rem .8rem; border: 1px solid rgb(255 255 255 / .6); border-radius: 4px; background: none; }
+.answer :focus-visible { outline-color: #ffe45c; }
+
 .foot { background: var(--asphalt-2); color: #fff; padding: 3rem var(--gut); }
 .foot > * { max-width: var(--max); margin-inline: auto; } .foot p + p { margin-top: .5rem; } .foot a { color: #fff; }
 .foot-name { font-weight: 800; font-size: 1.4rem; }
@@ -398,6 +446,12 @@ dialog button { border: 0; background: none; padding-inline: .8rem; }
   .duel { gap: 1.2rem .8rem; } .stat { grid-template-columns: 1fr 4rem 1fr; gap: .5rem; } .stat dd { font-size: 1rem; }
   .flags li { grid-template-columns: 4.5rem 1fr; } .flag { width: 4.5rem; height: 3.2rem; }
   .side { width: 88vw; }
+  .matched { grid-template-columns: 1fr; } .matched-road { border: 0; border-top: 14px solid var(--stripe); }
+  .races li { grid-template-columns: 1fr; } .when b { display: inline; margin-right: .4rem; }
+  .along-in { display: block; }
+  .answer { position: static; margin-top: 2rem; }
+  .answer.up { position: fixed; inset: auto 0 0; z-index: 15; margin: 0; max-height: 58vh; overflow: auto; border-top: 4px solid #fff; }
+  .along:has(.answer.up) main { padding-bottom: 50vh; }
 }
 @media (max-width: 24rem) { .brand { white-space: normal; width: 5.6rem; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
