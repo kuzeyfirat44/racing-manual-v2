@@ -99,8 +99,8 @@ if ($('#chassis')) {
   const svg = $('#chassis');
   const drive = {
     fwd: 'The front wheels pull the car and steer it. It is simple, light and safe in the wet. Ask too much of the front tyres at once and the car runs wide. The Honda Civic Type R works this way.',
-    rwd: 'The rear wheels push while the front wheels steer, so each pair has one job. It feels balanced, but too much power in a corner can make the back slide. The Mazda MX-5 and Subaru BRZ work this way.',
-    awd: 'Power goes to all four tyres, so there is grip in rain, snow and gravel. The extra parts add weight. The Lancer Evolution works this way.',
+    rwd: 'The rear wheels push while the front wheels steer, so each pair has one job. It feels balanced, but too much power in a corner can make the back slide. The Mazda MX-5 and Porsche 911 GT3 work this way.',
+    awd: 'Power goes to all four tyres, so there is grip in rain, snow and gravel. The extra parts add weight. The Toyota GR Yaris works this way.',
   };
   const move = {
     still: [1, 1, 1, 1, 'At a steady speed the weight is shared evenly. The bigger the circle, the harder that tyre is pressed into the road.'],

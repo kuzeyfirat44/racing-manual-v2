@@ -174,7 +174,7 @@ page({
       <p>The car manual starts at zero. Find out what the engine, gearbox and tyres do, and why it matters which wheels are driven. Four real cars show how it works.</p>
       <a class="btn" href="car-manual.html">Open the car manual</a>
     </div>
-    <div class="manual-cars">${['subaru-brz-gt300', 'mitsubishi-evo-3', 'mazda-mx-5', 'honda-civic-ek9'].map((f, i) => img(`img/cars/${f}.webp`, carManual.cars[i][1])).join('')}</div>
+    <div class="manual-cars">${carManual.cars.map(([f, n]) => img(`img/cars/${f}.webp`, n)).join('')}</div>
   </div>
 </section>
 
@@ -232,7 +232,7 @@ const chassis = `<svg id="chassis" viewBox="-130 -10 260 480" role="img" aria-la
 </svg>`;
 page({
   file: 'car-manual', title: 'The car manual', cls: 'manual',
-  desc: 'How a car works, explained from zero: engine, turbo, gearbox, tyres, driven wheels and weight transfer, with four real cars as examples.',
+  desc: 'How a car works, explained from zero: engine, turbo, electric motor, gearbox, tyres, driven wheels and weight transfer, with four real cars as examples.',
   main: `
 <section class="page-head"><div class="wrap"><h1>The car manual</h1><p class="lead">You don't need to know anything about cars to start here. Begin with the wheels, then meet four cars that each do one thing very well.</p></div></section>
 <section class="wrap lab-area">
@@ -250,8 +250,8 @@ page({
 <section class="wrap"><h2>Four cars, four lessons</h2>${carManual.cars.map(([f, n, lesson, story, rows]) => `<article class="machine" id="car-${f}">${img(`img/cars/${f}.webp`, n)}<div><h3>${lesson}: ${esc(n)}</h3><p>${text(story)}</p>${facts(rows)}</div></article>`).join('')}</section>
 <section class="soft"><div class="wrap two">
   <div><h2>Power for every tonne</h2><p>Power alone doesn't make a car quick. What counts is how much weight each horsepower has to move.</p>
-  <ul class="bars">${carManual.table.map(([n, hp, kg]) => { const r = Math.round(hp / kg * 1000); return `<li><span>${n}</span><b style="--w:${r / 2.4}%">${r} hp per tonne</b></li>`; }).join('')}</ul>
-  <p class="note">Figures are approximate and vary by year and market.</p></div>
+  <ul class="bars">${carManual.table.map(([n, hp, kg]) => { const r = Math.round(hp / kg * 1000); return `<li><span>${n}</span><b style="--w:${r / 3.6}%">${r} hp per tonne</b></li>`; }).join('')}</ul>
+  <p class="note">Figures are approximate and vary by year and market. The Ioniq is shown with its ten-second boost.</p></div>
   <div><h2>Best of the four at</h2><table class="plain"><thead><tr><th scope="col">Job</th><th scope="col">Winner</th><th scope="col">Runner-up</th></tr></thead><tbody>${carManual.best.map(([a, b, c]) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`).join('')}</tbody></table></div>
 </div></section>
 <section class="wrap"><h2>Go deeper</h2><div class="folds">${carManual.deeper.map(([k, v]) => `<details id="${slug(k)}"><summary>${k}</summary><p>${text(v)}</p></details>`).join('')}</div></section>
